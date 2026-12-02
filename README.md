@@ -165,7 +165,7 @@ A Minecraft-style floating-island diorama rendered entirely on the CPU: no OpenG
 ## Currently working on
 
 <!-- CURRENTLY_WORKING_START -->
-- Working on **eldmark/eldmark** (main) — `cbda374` chore(profile): sync status panel
+- Working on **eldmark/eldmark** (main) — `7150a38` fix(profile): handle pushes from repos without a card
 <!-- CURRENTLY_WORKING_END -->
 
 ---
@@ -173,7 +173,10 @@ A Minecraft-style floating-island diorama rendered entirely on the CPU: no OpenG
 ## Recent development
 
 <!-- LATEST_COMMIT_START -->
-
+- **[parcial4-logica](https://github.com/eldmark/parcial4-logica)** · `8558757` — Agrega capturas de la interfaz al README y como anexos del reporte, con el enlace al repositorio _(2026-11-24)_
+- **[parcial4-logica](https://github.com/eldmark/parcial4-logica)** · `7c9062a` — Quita el guion del video y ajusta las citas APA de uso de IA _(2026-11-24)_
+- **[crew-mcp](https://github.com/eldmark/crew-mcp)** · `78d3545` — feat(context): supply automatic diffs to text-only reviewers _(2026-11-04)_
+- **[batz](https://github.com/eldmark/batz)** · `90578a2` — Añade el enlace de producción en Render _(2026-11-17)_
 <!-- LATEST_COMMIT_END -->
 
 ---
