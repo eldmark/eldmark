@@ -12,6 +12,10 @@
   <b>Production e-commerce + CRM</b> · <b>MCP servers with hybrid search</b> · <b>−30% LLM tokens in production</b>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=eldmark&amp;color=3d59a1&amp;style=flat-square" alt="GitHub profile views" />
+</p>
+
 ---
 
 ## About
