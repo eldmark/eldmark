@@ -311,14 +311,7 @@ def lead_with(cards, active_repo):
     return sorted(cards, key=lambda c: c.get("repo", "").split("/")[-1] != active_repo)
 
 
-def build(user):
-    cards = json.loads((PROJECTS / "projects.json").read_text())["cards"]
-    push = latest_push(user)
-
-    if push:
-        cards = lead_with(cards, push[0])
-        CHANGES["lead"] = cards[0]["id"]
-
+def build(cards, push):
     for card in cards:
         if card.get("image"):
             sync_image(card)
@@ -458,11 +451,15 @@ def commit_message():
 if __name__ == "__main__":
     user = sys.argv[1] if len(sys.argv) > 1 else "eldmark"
     dest = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "assets" / "generated" / "hero.svg"
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(build(user))
     cards = json.loads((PROJECTS / "projects.json").read_text())["cards"]
-    if CHANGES["lead"]:
-        cards = lead_with(cards, next(c["repo"].split("/")[-1] for c in cards if c["id"] == CHANGES["lead"]))
+    push = latest_push(user)
+    if push:
+        cards = lead_with(cards, push[0])
+        if cards and cards[0].get("repo", "").split("/")[-1] == push[0]:
+            CHANGES["lead"] = cards[0]["id"]
+
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(build(cards, push))
     (ROOT / ".profile-projects.md").write_text(projects_block(cards))
     (ROOT / ".commit-message").write_text(commit_message())
     print(f"wrote {dest} ({dest.stat().st_size // 1024} KB)")
