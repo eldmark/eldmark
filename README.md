@@ -169,7 +169,7 @@ A Minecraft-style floating-island diorama rendered entirely on the CPU: no OpenG
 ## Currently working on
 
 <!-- CURRENTLY_WORKING_START -->
-- Working on **eldmark/eldmark** (main) — `0ef24bc` docs(profile): add profile views counter
+- Working on **eldmark/eldmark** (main) — `b4edd89` chore(profile): sync status panel
 <!-- CURRENTLY_WORKING_END -->
 
 ---
