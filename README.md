@@ -169,7 +169,7 @@ A Minecraft-style floating-island diorama rendered entirely on the CPU: no OpenG
 ## Currently working on
 
 <!-- CURRENTLY_WORKING_START -->
-- Working on **eldmark/eldmark** (main) — `675a381` chore(profile): sync status panel
+- Working on **eldmark/eldmark** (main) — `850218d` chore(profile): sync status panel
 <!-- CURRENTLY_WORKING_END -->
 
 ---
@@ -177,11 +177,11 @@ A Minecraft-style floating-island diorama rendered entirely on the CPU: no OpenG
 ## Recent development
 
 <!-- LATEST_COMMIT_START -->
+- **[barbershop-rust](https://github.com/eldmark/barbershop-rust)** · `02b13ff` — Use csgt-auth Registered and csgt-crud soft deletes instead of app workarounds _(2026-12-17)_
+- **[barbershop-rust](https://github.com/eldmark/barbershop-rust)** · `eb4c898` — Bypass the laravel-vite-plugin CI check for vitest _(2026-12-17)_
 - **[portfolio](https://github.com/eldmark/portfolio)** · `68ae2a2` — fix(ci): build shared before typechecking apps _(2026-12-10)_
 - **[eldmark](https://github.com/eldmark/eldmark)** · `7150a38` — fix(profile): handle pushes from repos without a card _(2026-12-02)_
 - **[parcial4-logica](https://github.com/eldmark/parcial4-logica)** · `8558757` — Agrega capturas de la interfaz al README y como anexos del reporte, con el enlace al repositorio _(2026-11-24)_
-- **[parcial4-logica](https://github.com/eldmark/parcial4-logica)** · `7c9062a` — Quita el guion del video y ajusta las citas APA de uso de IA _(2026-11-24)_
-- **[crew-mcp](https://github.com/eldmark/crew-mcp)** · `78d3545` — feat(context): supply automatic diffs to text-only reviewers _(2026-11-04)_
 <!-- LATEST_COMMIT_END -->
 
 ---
